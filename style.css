@@ -1,0 +1,16 @@
+#box{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+
+.dog{
+    height: 200px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+img{
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
